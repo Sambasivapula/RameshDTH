@@ -1,0 +1,1101 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8"/>
+    <title>Not Found</title>
+    
+    
+    <meta name="template" content="d2h-template"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    
+
+<meta property="og:site_name" content="D2h"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://www.d2h.com/content/d2h/us/en/errors/404.html"/>
+<meta property="og:title" content="Not Found"/>
+<meta property="og:description"/>
+<meta property="og:image"/>
+    <meta name="robots"/>
+    <script defer="defer" type="text/javascript" src="/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js" data-status="404"></script>
+<link href="/content/dam/d2h/header/favicon.ico" rel="shortcut icon" type="images/x-icon"/>
+    
+     
+        <meta content="https://bizlogic-api.d2h.com" name="api_domain_name_biz_logic"/>
+    
+<link rel="canonical" href="/content/d2h/us/en/errors/404.html"/>
+
+
+    
+
+    
+
+
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-1021939526"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-1021939526');
+</script>
+
+
+
+
+    <!-- Google Tag Manager-->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-57RJCGC');</script>
+<!-- End Google Tag Manager -->
+
+
+
+<!-- Event snippet for Form Submit D2H conversion page -->
+
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-1021939526/eV_eCO6Iu8YaEMaepucD',
+      'value': 1.0,
+      'currency': 'INR',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+
+<script>
+  window.addEventListener('load', function () {
+    gtag('event', 'conversion', {
+      'send_to': 'AW-1021939526/eV_eCO6Iu8YaEMaepucD',
+      'value': 1.0,
+      'currency': 'INR'
+    });
+  });
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1899493410836136');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1899493410836136&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet"/>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDcxmqmjVLW0Xxr6etrZtO7CkMaI6SFA4A&libraries=places"></script>
+<script src="https://assets.adobedtm.com/1ca45395aadf/b5e82dba4151/launch-52bedf672ed2.min.js" async></script>
+
+<script>
+    const D2H_GLOBAL_REDIRECT_URLS = {
+        homepage: ".html",
+        quickrechargepage: ".html",
+        quickdetailspage: ".html",
+        getaconnectionpage: ".html",
+        selectyourstbpage: ".html",
+        productsummarypage: ".html",
+        loginpage: ".html",
+        selfhelppage: ".html",
+        selfhelpknowyouraccount: "",
+        selfhelpfaq: "",
+        selfhelprefresh: "",
+        selfhelpdiytools: "",
+        selfhelpcomplaint: "",
+        accountinfopage: ".html",
+        viewplanpage: ".html",
+        viewplan: "",
+        viewpland2hcombo: "",
+        viewplanhybrid: "",
+        viewplanfta: "",
+        viewplanaddons: "",
+        viewplanftaaddon: "",
+        viewplanlacart: "",
+        viewplanbroadcaster: "",
+        myaccountpage: ".html",
+        rechargepage: ".html",
+        bestofferpage: ".html",
+        changepwdpage: ".html",
+        exploremorepage: ".html",
+        managepackpage: ".html",
+        referearnpage: ".html",
+        sdtohdpage: ".html",
+        complaintpage: ".html",
+        settopboxpage: ".html",
+        watchocouponpage: ".html",
+        modifyplanpage: ".html",
+        servicerequestpage: ".html",
+        troubleshootingpage: ".html",
+        boxserviceplanpage: ".html",
+        editprofilepage: ".html",
+        codrequestpage: ".html",
+        channelfinderpage: ".html"
+    };
+    </script>
+
+    
+    <link rel="stylesheet" href="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-base.lc-0148321bbd8096a5e6e00c2ff2004902-lc.min.css" type="text/css">
+<link rel="stylesheet" href="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-d2h.lc-4f9463eb54d4530c05b275fba98fd1f3-lc.min.css" type="text/css">
+<script src="/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js"></script>
+<script src="/etc.clientlibs/clientlibs/granite/jquery/granite/csrf.lc-652a558c3774088b61b0530c184710d1-lc.min.js"></script>
+<script src="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-base.lc-b52c351161a9621db9d246282c2ca824-lc.min.js"></script>
+<script src="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-d2h.lc-be8da9283e16f62d744103672dc86311-lc.min.js"></script>
+
+
+
+
+
+<!-- 
+<script async>
+    
+    setTimeout(() => {
+        debugger;
+    
+        const cookieValue = getCookie('d2h-app-token');
+        console.log('Cookie value: two', cookieValue);
+        if(cookieValue){
+            debugger;
+            CheckUserDetailsViaMeta(getCookie('d2h-app-smsid'), getCookie('d2h-app-token'),"app");
+            createCookieApp("source", getCookie('d2h-app-source') || "app");
+        }
+        // let appDataElement1 = cookieValue;//document.querySelector('meta[name="app-data"]')?.getAttribute("content")
+        // if (appDataElement1) {
+        //     const appData = JSON.parse(appDataElement1);
+        //     if (appData?.token) {
+        //         if (appData?.smsid) {
+        //                CheckUserDetailsViaMeta(getCookie('d2h-app-smsid'), getCookie('d2h-app-token'),"app");
+        //                createCookieApp("source", getCookie('d2h-app-source') || "app");
+        //         }
+        //     }
+        // }
+    }, 1000);
+    
+    
+    
+        function CheckUserDetailsViaMeta(smsid,token, source) {
+            const apiDomain = document.querySelector('meta[name="api_domain_name_biz_logic"]').getAttribute("content");
+            const apiUrl = apiDomain+"/api/Subscriber/SubscriberCompleteInfo";
+    
+            const requestData = {
+                SmsId: smsid || "0",
+                VcNo: '0',
+                MobileNo: '0',
+                Source: "MA",
+                CustomerId: '0',
+                isD2H: "2"
+            };
+            fetch(apiUrl, {
+                method: "POST",
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': token
+                },
+                body: JSON.stringify(requestData)
+            })
+                .then(response => response.json())
+                .then(responseData => {
+                    debugger;
+                    if (responseData?.data?.resultCode === 0) {
+                        let userObj = {
+                            subscriberName: responseData.data.result.subscriberName,
+                            email: responseData.data.result.communication.email,
+                            rmn: responseData.data.result.communication.rmnMobilNo,
+                            smsid: responseData.data.result.smsid,
+                            vcNo: responseData.data.result.multiVCInfoList[0].vcNo,
+                            d2HCustomerID: responseData.data.result.d2HCustomerID,
+                            address: responseData.data.result.communication.address,
+                            multiVCInfoList: responseData.data.result.multiVCInfoList,
+                        };
+                        console.log(" inside subscriber info");
+    
+                        localStorage.setItem("user", JSON.stringify(userObj));
+                        createCookieApp("RequestVerificationToken", token, 19);
+                        createCookieApp("token", token, 19);
+                        createCookieApp("userloggedin", true, 18);
+                        createCookieApp("source", "MA", 19);
+                        const url = new URL(window.location);
+                        url.searchParams.delete('param'); // Remove only the 'param' query parameter
+                        window.history.replaceState(null, '', url);
+                        window.location.reload()
+                    }
+                })
+                .catch(error => {
+                    //  Swal.fire("", dishTvFormJson?.errorValidation, "error");
+                    console.error("Fetch error:", error);
+                });
+        }
+    
+        function createCookieApp(name, value, minutes = 5) {
+                let expires = "";
+                if (minutes) {
+                    const date = new Date();
+                    date.setTime(date.getTime() + minutes * 60 * 1000);
+                    expires = "; expires=" + date.toUTCString();
+                    document.cookie = encodeURIComponent(name + "_expires") + "=" + encodeURIComponent(date.toUTCString()) + expires + "; path=/";
+                }
+                document.cookie = encodeURIComponent(name) + "=" + encodeURIComponent(value) + expires + "; path=/";
+            }
+    
+        function getCookie(name) {
+          const cookieRegex = new RegExp(`(?:^|;\\s*)=([^;]*)`);
+          const match = document.cookie.match(cookieRegex);
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+    
+    </script> -->
+    
+    
+    
+    
+    
+    <!--ipl-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"/>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+ <!--ipl end-->
+    
+    
+    
+
+    
+
+    
+    
+    <link rel="stylesheet" href="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-d2h-global.lc-c5c032771a590620f57b58bb7184ced1-lc.min.css" type="text/css">
+<link rel="stylesheet" href="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.css" type="text/css">
+<link rel="stylesheet" href="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-site.lc-609df072b47c4df58cf56ba48ed54918-lc.min.css" type="text/css">
+
+
+    
+    
+    <script async src="/etc.clientlibs/core/wcm/components/commons/datalayer/v2/clientlibs/core.wcm.components.commons.datalayer.v2.lc-1e0136bad0acfb78be509234578e44f9-lc.min.js"></script>
+
+
+    
+    <script async src="/etc.clientlibs/core/wcm/components/commons/datalayer/acdl/core.wcm.components.commons.datalayer.acdl.lc-bf921af342fd2c40139671dbf0920a1f-lc.min.js"></script>
+
+
+
+    
+    
+</head>
+    <body id="d2hpage-f84ee3762a" data-cmp-link-accessibility-enabled data-cmp-link-accessibility-text="opens in a new tab" data-cmp-data-layer-enabled data-cmp-data-layer-name="adobeDataLayer" class="d2hpage page basicpage">
+          
+               <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57RJCGC"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<script defer>
+ window.addEventListener("DOMContentLoaded", () => {
+    setTimeout(() => {
+      const existPageLoadEvent = window.adobeDataLayer.find((item) => item.event === "pageLoaded");
+      if (!existPageLoadEvent) {
+        window.adobeDataLayer = window.adobeDataLayer || [];
+        window.adobeDataLayer.push({
+          "event": "pageLoaded",
+          "xdmPageLoad": {
+            "web": {
+              "webPageDetails": {
+                pageName: window.analyticsPageTitle,
+                brand: "d2h",
+                channel: (window.innerWidth < 650 ? "msite" : "web") + "|" + document.title,
+              }
+            },
+            "custData": {
+              customerID: JSON.parse(localStorage.getItem("userDetails"))?.idu?.vcNo || JSON.parse(localStorage.getItem("userInfo"))?.customerId || "",
+              loginStatus: getCookie("RequestVerificationToken") ? "logged-in" : "guest",
+              platform: window.innerWidth < 650 ? "mobile website" : "desktop website",
+            }
+          }
+        });
+        _satellite.track("generic_load");
+      }
+    }, 500);
+  })
+</script>
+          
+          
+        <script>
+          var dataLayerName = 'adobeDataLayer' || 'adobeDataLayer';
+          window[dataLayerName] = window[dataLayerName] || [];
+          window[dataLayerName].push({
+              page: JSON.parse("{\x22d2hpage\u002Df84ee3762a\x22:{\x22@type\x22:\x22dishtv\u002Daem\u002Dweb\u002Dplatform\/components\/d2h\/d2hpage\x22,\x22repo:modifyDate\x22:\x222025\u002D08\u002D08T07:48:17Z\x22,\x22dc:title\x22:\x22Not Found\x22,\x22xdm:template\x22:\x22\/conf\/dishtv\u002Daem\u002Dweb\u002Dplatform\/settings\/wcm\/templates\/d2h\u002Dtemplate\x22,\x22xdm:language\x22:\x22en\x22,\x22xdm:tags\x22:[],\x22repo:path\x22:\x22\/content\/d2h\/us\/en\/errors\/404.html\x22}}"),
+              event:'cmp:show',
+              eventInfo: {
+                  path: 'page.d2hpage\u002Df84ee3762a'
+              }
+          });
+        </script>
+        
+        
+            
+
+
+
+
+            
+<div class="root container responsivegrid">
+
+    
+  <div id="container-9ea07a702b" class="cmp-container publishmode">
+    
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="experiencefragment aem-GridColumn aem-GridColumn--default--12">
+<div id="experiencefragment-2d22a97639" class="cmp-experiencefragment cmp-experiencefragment--header">
+
+
+    
+    
+     
+     <div id="d2h-theme-initialise" class="cmp-container publishmode">
+          
+          <div class="d2h-header"><script rel="preload" async src="https://cse.google.com/cse.js?cx=d91a9dabf76e0f248"></script>
+
+
+    
+    
+<link rel="stylesheet" href="/etc.clientlibs/dishtv-aem-web-platform/components/d2h/d2h-header/clientlib.lc-46068a8a16b8278fbded01c8ed5e4c24-lc.min.css" type="text/css">
+
+
+
+
+<script src="https://assets.adobedtm.com/1ca45395aadf/b5e82dba4151/launch-b52da741c7b8-development.min.js" async></script>
+
+<!-- Page Loader -->
+<div id="pageloader" style="display: none;">
+    <img src="/content/dam/d2h/homepage/Ajax-loader.gif" style="width: 100px;" alt="processing..."/>
+  </div>
+
+<!-- <sly data-sly-resource="pageLoader"></sly> -->
+<meta content="hiBZWqPyF9xkHuHerKLM-_eQ9Mhq_EAe_Xe1d_2blzE" name="google-site-verification"/>
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.7/css/jquery.dataTables.css"/>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<h1 style="display:none">Best DTH Service Provider</h1>
+<meta content="6uyj5qma685vv9bsu9o8pd9x9f9y09" name="facebook-domain-verification"/>
+<div class="top-bar hidden-xs hidden-sm" id="top-bar">
+    <div class="d2h-container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 d2h-theme-header" style="background: #fff;">
+                <div class="navbar-header">
+                    <div class="logo">
+                        <a href="/content/d2h/us/en/homepage.html">
+                            <img src="/content/dam/d2h/homepage/logo.png"/>
+                        </a>
+                    </div>
+                </div>
+                
+                <ul class="top-info box-info">
+                    <li class="nav-search">
+                        <form class="form-search form-search-desk">
+                            <span id="search">
+                                <input class="form-control search-ico" id="search-btn" placeholder="Search" type="text"/>
+                            </span>
+                        </form>
+                    </li>
+                    <button class="signin-btn" id="signin-button" type="submit" data-afterLoginPage="/content/d2h/us/en/homepage/my-account.html">
+                        <a class="signin-button-redirection" href="/login.html">Sign in</a></button>
+                    <li id="quick-rechg" data-myRechgPath="/content/d2h/us/en/homepage/my-account/recharge.html" data-quickRechgPath="/content/d2h/us/en/homepage.html#quick-recharge">
+                        <a class="info-text header-0" href="/content/d2h/us/en/homepage.html#quick-recharge-form" id="quick-recharge-button">Quick Recharge</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<hr id="topbar-hr1" style="margin: 0;"/>
+
+<div class="top-bar visible-xs visible-sm header-mob" id="top-bar">
+    <div class="d2h-container">
+        <div class="row row-box">
+            <div class="d2h-theme-header">
+
+                <div class="logo">
+                    <a href="/content/d2h/us/en/homepage.html">
+                        <img src="/content/dam/d2h/homepage/logo.png"/>
+                    </a>
+                </div>
+                
+                <ul class="top-info margin-rgt-0">
+                    <div class="selfhelp-mob">
+                        <a href="/self-help/know-your-account.html">
+                            <button class="mob-btn self-help" type="submit">
+                                Self Help
+                            </button></a>
+                       
+                    </div>
+                    <li class="lang-mob"><select class="language" id="P9LngDdlMob" onchange="ChangeLanguage(this);">
+                        <option selected="selected" value="en-in">EN</option>
+                        <option value="hi-in">HI (हिंदी)</option>
+                        <option value="ta-in">TA (தமிழ்)</option>
+                        <option value="te-in">TE (తెలుగు)</option>
+                        <option value="ml-in">ML (മലയാളം)</option>
+                        <option value="kn-in">KN (ಕನ್ನಡ )</option>
+                        <option value="bn-in">BN (বাংলা)</option>
+                        <option value="gu-in">GU (ગુજરાતી)</option>
+                        <option value="mr-in">MR (मराठी)</option>
+                    </select></li>
+                    <div class="user-icon">
+                        <a class="visible-xs visible-sm select_button1" href="/login.html">
+                            <img alt class="imgs" href="" src="/content/dam/d2h/homepage/Account.png"/>
+                        </a></div>
+                    <button class="navbar-toggle icon-toggle" type="button">
+                        <div id="navbar-hamburger">
+                            <img alt="" src="/content/dam/d2h/homepage/Frame.png"/>
+                        </div>
+                        <div class="hidden" id="navbar-close">
+                            <img alt src="/content/dam/d2h/homepage/cross-mobile.png"/>
+                        </div>
+                    </button>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<hr id="topbar-hr2"/>
+
+<header class="header inner " id="header">
+    <div class="d2h-container" style="margin-top: 0PX;">
+        <div class="navbar-header1 d-none">
+            <div class="logo" style="padding: 0 !important;">
+                <a href="/content/d2h/us/en/homepage.html">
+                    <img src="/content/dam/d2h/homepage/logo.png"/>
+                </a>
+            </div>
+        </div>
+        <div class="row">
+            <div class="site-nav-inner">
+                <div class="mob-topbar">
+                    <li class="new-conn-mob">
+                        <select autocomplete="off" class="select-conn-mob" id="ddlSelect" onchange="ondropdownselection(this.value)">
+                            <option value="#">
+                                Get  a Connection
+                            </option>
+                        
+                            <option value="/content/d2h/us/en/homepage.html#new-connection-form2">
+                                New Customer
+                            </option>
+                        
+                            <option value="/content/d2h/us/en/homepage/my-account/upgrade-connection.html">
+                                Upgrade Your Box
+                            </option>
+                        
+                            <option value="/content/d2h/us/en/homepage/second-connection.html">
+                                Second Connection
+                            </option>
+                        </select>
+                    </li>
+                    <button id="headerSubmitd2h" class="quick-rec-mob " redirectLink="#quick-recharge-form" type="submit">Quick Recharge
+                    </button>
+                </div>
+                <nav class="collapse navbar-collapse navbar-responsive-collapse pull-left navbar-collapse-mob">
+                    <li class="nav-search search-mob">
+                        <form class="form-search form-search-desk">
+                            <span id="search">
+                                <input class="form-control search-ico" placeholder="Search" type="text"/>
+                            </span>
+                        </form>
+                    </li>
+                    <ul class="nav navbar-nav li-dropdown">
+                        <li class="dropdown visible-desk  hidden-xs hidden-sm" id="mob-menu">
+                            <a class="dropdown-toggle" href="#">
+                                Get a Connection
+                                <i class="fa fa-angle-down"></i></a>
+                            <ul class="dropdown-menu drop animated fadeIn check-dropdown add-hover-bg" role="menu">
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle" href="/content/d2h/us/en/homepage.html#new-connection-form">New Connection</a>
+                                    
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle" href="/my-account/upgrade-connection.html">Upgrade Your Box</a>
+                                    
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle" href="/second-connection.html#getacallback">Second Connection</a>
+                                    
+                                </li>
+                            </ul>
+                        </li>
+<li class="dropdown visible-desk  hidden-xs hidden-sm" id="mob-menu">
+                            <a class="dropdown-toggle" href="/subscription-plan/d2h-combo.html">
+                                Subscription Plans
+                                </a>
+                            
+                        </li>
+<li class="dropdown visible-desk  hidden-xs hidden-sm" id="mob-menu">
+                            <a class="dropdown-toggle" href="/my-account/manage-pack.html">
+                                MMP
+                                </a>
+                            
+                        </li>
+<li class="dropdown visible-desk  hidden-xs hidden-sm" id="mob-menu">
+                            <a class="dropdown-toggle" href="#">
+                                Active Service
+                                <i class="fa fa-angle-down"></i></a>
+                            <ul class="dropdown-menu drop animated fadeIn check-dropdown add-hover-bg" role="menu">
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle">Lifestyle </a>
+                                    <ul class="dropdown-menu">
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/lifestyle/ayushman-active.html">Ayushman Active</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/lifestyle/fitness-active.html">Fitness Active</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle">Devotional and Astrology</a>
+                                    <ul class="dropdown-menu">
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/devotional-and-astrology/bhakti-active.html">Bhakti Active</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle">Movies</a>
+                                    <ul class="dropdown-menu">
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/movies/cine-active.html">Cine Active</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/movies/evergreen-classics-active.html">Evergreen Classics Active</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/movies/movies-active.html">Movies Active</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/movies/short-s-tv-active.html">Short&#39;s TV Active</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/movies/hollywood-indie-active.html">Hollywood Indie Active</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle">Entertainment</a>
+                                    <ul class="dropdown-menu">
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/entertainment/comedy-active.html">Comedy Active</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/entertainment/rangmanch-active.html">Rangmanch Active</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/entertainment/songdew.html">Songdew</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/entertainment/korean-drama-active.html">Korean Drama Active</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/entertainment/zindagi-active.html">Zindagi Active</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle">Combo Services</a>
+                                    <ul class="dropdown-menu">
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/combo-services/all-vas-pack.html">All VAS pack</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/combo-services/entertainment-dhamaka.html">Entertainment Dhamaka</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/combo-services/bollywood-hungama-active-and-evergreen-classics-active.html">Bollywood Hungama Active And Evergreen Classics Active Combo</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/combo-services/bollywood-hungama-active-and-cine-active-combo.html">Bollywood Hungama Active And Cine Active Combo</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/combo-services/bollywood-hungama-active-and-movies-active-combo.html">Bollywood Hungama Active And Movies  Active Combo</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/combo-services/bollywood-hungama-active-and-music-active-combo.html">Bollywood Hungama Active And Music Active Combo</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/combo-services/bollywood-hungama-active-and-hits-active-combo.html">Bollywood Hungama Active And Hits Active Combo</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/combo-services/bollywood-hungama-active-and-shorts-active-combo.html">Bollywood Hungama Active And Shorts Active Combo</a>
+                                        </li>
+                                    
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/combo-services/bollywood-hungama-active-and-thriller-active-combo.html">Bollywood Hungama Active And Thriller Active Combo</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle">Regional</a>
+                                    <ul class="dropdown-menu">
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/regional/telugu-active.html">Telugu Active</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle">Kids</a>
+                                    <ul class="dropdown-menu">
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/kids/kids-active.html">Kids Active</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle">Nfdc</a>
+                                    <ul class="dropdown-menu">
+                                        <li id="btnSubmit" class="btn-list">
+                                            <a class="btn-wrap" href="/active-service/nfdc/nfdc.html" target="_blank">Nfdc</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+<li class="dropdown visible-desk  hidden-xs hidden-sm" id="mob-menu">
+                            <a class="dropdown-toggle" href="#">
+                                What&#39;s New
+                                <i class="fa fa-angle-down"></i></a>
+                            <ul class="dropdown-menu drop animated fadeIn check-dropdown add-hover-bg" role="menu">
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle" href="/subscription-plan/hybrid.html">Watcho OTT Packs</a>
+                                    
+                                </li>
+                            
+                                <li class="dropdown-submenu" id="menu-box">
+                                    <a class="mobile-subtoggle" href="/my-account/box-service-plan.html">Box Service Plan</a>
+                                    
+                                </li>
+                            </ul>
+                        </li>
+<li class="dropdown visible-desk  hidden-xs hidden-sm" id="mob-menu">
+                            <a class="dropdown-toggle" href="/consumer-corner.html">
+                                Consumer Corner
+                                </a>
+                            
+                        </li>
+<li class="dropdown visible-desk  hidden-xs hidden-sm" id="mob-menu">
+                            <a class="dropdown-toggle" href="/self-help/know-your-account.html">
+                                Self Help
+                                </a>
+                            
+                        </li>
+<li class="dropdown visible-desk  hidden-xs hidden-sm" id="mob-menu">
+                            <a class="dropdown-toggle" href="/contact-us.html">
+                                Contact Us
+                                </a>
+                            
+                        </li>
+
+                        <li class="cross-hover language-dropdown">
+                            <img alt class="imgs top-margin" height="16" src="/content/dam/d2h/header/langIcon.png" width="16"/>
+                            <div class="select language-select">
+                                <select class="language lang-desk" id="P9LngDdl" onchange="ChangeLanguage(this);">
+                                    <option selected="selected" value="en-in">EN</option>
+                                    <option value="hi-in">HI (हिंदी)</option>
+                                    <option value="ta-in">TA (தமிழ்)</option>
+                                    <option value="te-in">TE (తెలుగు)</option>
+                                    <option value="ml-in">ML (മലയാളം)</option>
+                                    <option value="kn-in">KN (ಕನ್ನಡ )</option>
+                                    <option value="bn-in">BN (বাংলা)</option>
+                                    <option value="gu-in">GU (ગુજરાતી)</option>
+                                    <option value="mr-in">MR (मराठी)</option>
+                                </select>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <!-- Site nav inner end -->
+            <div class="search" style="display: none;">
+                <div class="gcse-search"></div>
+                <span class="search-close">&times;</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+    
+    
+<script src="/etc.clientlibs/dishtv-aem-web-platform/components/d2h/d2h-header/clientlib.lc-902d6120f4815274552a7f162af60293-lc.min.js"></script>
+
+
+
+</div>
+
+          
+     </div>
+
+</div>
+
+    
+</div>
+<div class="container responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+    
+  <div id="container-cd312f0eb3" class="cmp-container publishmode">
+    
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="affiliateSuccess aem-GridColumn aem-GridColumn--default--12"><div class="site-wrapper" style="background-image: url(/Content/images/affiliate/img2.jpg)">
+    <div class="icon-scroll"></div>
+    <div class="d2h-container">
+        <div class="divider90"></div>
+        <div class="divider90"></div>
+        <div class="divider50"></div>
+        <div class="clearfix"></div>
+        <div class="col-sm-12 centerDiv">
+            <center>
+                <img src="/content/dam/d2h/footer-pages/404-error-banner.jpg" class="img-responsive"/>
+            </center>
+        </div>
+        <div class="divider90"></div>
+        <div class="divider50"></div>
+    </div>
+</div></div>
+
+    
+</div>
+
+  </div>
+
+    
+</div>
+<div class="experiencefragment aem-GridColumn aem-GridColumn--default--12">
+<div id="experiencefragment-23a4367850" class="cmp-experiencefragment cmp-experiencefragment--footer">
+
+
+    
+  <div id="container-94165b1ef7" class="cmp-container publishmode">
+    
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="footer aem-GridColumn aem-GridColumn--default--12">
+<footer class="footer aos-init" data-aos data-aos-anchor-placement="center-bottom" data-aos-duration="500" id="footer">
+  <div class="footer-top">
+    <div class="d2h-container footer-top-mob">
+      <img src="/content/dam/d2h/homepage/footerlogo.png" id="footerLogo" alt="logo" class="d2h-logo-mob" footerlink="/content/d2h/us/en/homepage.html"/>
+      <div class="download-app-footer">
+        <p>Get the App</p>
+        <img alt="Watcho " id="WatchoImage" class="pull-left" rel="preload" src="/content/dam/d2h/homepage/watcho.png" watcholink="https://play.google.com/store/apps/details?id=com.watcho&amp;hl=en_IN&amp;gl=US" target="_blank"/>
+      </div>
+      <hr/>
+    </div>
+  </div>
+  <div class="footer-main">
+    <div class="d2h-container">
+      <div class="row">
+        <div class="col-md-2 col-sm-12 col-xs-12 footer-widget" style="padding-right: 0;">
+          <h3 class="widget-title toggle">Subscription Plans <img class="toggle-img" src="/content/dam/d2h/homepage/add.png"/>
+          </h3>
+          
+          <ul class="list-arrow toggle-content">
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/subscription-plan/d2h-combo.html"> D2H Recommended Combo</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/subscription-plan/addons.html">D2H Addons</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/subscription-plan/fta.html">FTA</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/subscription-plan/fta-add-on.html">FTA Addon</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/subscription-plan/a-la-cart.html">A-la-Carte</a>
+            </li>
+          </ul>
+        </div>
+<div class="col-md-2 col-sm-12 col-xs-12 footer-widget" style="padding-right: 0;">
+          <h3 class="widget-title toggle">Recharge <img class="toggle-img" src="/content/dam/d2h/homepage/add.png"/>
+          </h3>
+          
+          <ul class="list-arrow toggle-content">
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/content/d2h/us/en/homepage.html#quick-recharge-form">Quick Recharge</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/self-help/know-your-account.html">Know your a/c Balance</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" id="subscriberCorner" href="/login.html" target="_blank">Subscriber Corner</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/my-account/for-pay-later.html">Pay Later</a>
+            </li>
+          </ul>
+        </div>
+<div class="col-md-2 col-sm-12 col-xs-12 footer-widget" style="padding-right: 0;">
+          <h3 class="widget-title toggle">Customer Service <img class="toggle-img" src="/content/dam/d2h/homepage/add.png"/>
+          </h3>
+          
+          <ul class="list-arrow toggle-content">
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/my-account/troubleshooting.html">Trouble Shooting</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/self-help/refresh-account.html">Refresh Account</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/self-help/track-your-complaint.html">Complaint &amp; Request</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/dealer-locator.html">Dealer Locator</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/channel-finder.html">Channel Number finder</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/my-account/edit-profile.html">Update Account Details</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/service-guarantee.html" target="_blank">Service Guarantee</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/regulatory/trai.html">Regulatory Guideline</a>
+            </li>
+          </ul>
+        </div>
+<div class="col-md-2 col-sm-12 col-xs-12 footer-widget" style="padding-right: 0;">
+          <h3 class="widget-title toggle">Other <img class="toggle-img" src="/content/dam/d2h/homepage/add.png"/>
+          </h3>
+          
+          <ul class="list-arrow toggle-content">
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/affilate-program.html">Be e-commerce Business Partner </a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/content/dam/d2h/consumer-corner-pdf/hardwarecharges-d2h.pdf" target="_blank">Service Charges</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/corporate-connection.html">Corporate Connection</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/media-press-releases.html">Media/Press Release</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/direct-to-heart/blog.html">Blog - Direct to Heart</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/self-help/faq.html"> FAQs</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/contact-us.html">Customer Care Support</a>
+            </li>
+          
+            <li>
+              <a url-myaccount="/content/d2h/us/en/homepage/my-account.html" href="/nodal-office.html">Nodal Officer</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+      <hr id="hr-2"/>
+    </div>
+  </div>
+  <!-- Footer main end -->
+  <div class="copyright">
+    <div class="d2h-container">
+      <div class="row">
+        <div class="col-xs-12 col-sm-10 col-md-10 col-lg-81 row-sizing " style="z-index: 100">
+          <a class="footmenu" href="/footer/about-us.html">About Us</a>
+        
+          <a class="footmenu" href="/footer/privacy-policy.html">Privacy Policy</a>
+        
+          <a class="footmenu" href="/terms-and-conditions.html">Terms &amp; Conditions</a>
+        
+          <a class="footmenu" target="_blank" href="https://www.dishd2h.com/corporate-governance">Investors</a>
+        
+          <a class="footmenu" target="_blank" href="/footer/disclaimer.html">Disclaimer</a>
+        
+          <a class="footmenu" href="/footer/offers-terms-conditions.html">Offer Terms &amp; Conditions</a>
+        </div>
+        <div class="col-lg-31 col-md-2 col-sm-2 footer-social-icons">
+          <a href="https://twitter.com/i/flow/login" target="_blank">
+            <img src="/content/dam/d2h/social-media/twitter-new.png" aria-hidden="true" class="img-mob-pad"/>
+          </a>
+        
+          <a href="https://www.instagram.com/d2h_official/?hl=en" target="_blank">
+            <img src="/content/dam/d2h/social-media/insta1.png" aria-hidden="true" class="img-mob-pad"/>
+          </a>
+        
+          <a href="https://www.facebook.com/officiald2h/" target="_blank">
+            <img src="/content/dam/d2h/social-media/facebook1.png" aria-hidden="true" class="img-mob-pad"/>
+          </a>
+        </div>
+        <div class="copyright" style="display: none">
+          <div class="d2h-container">
+            <div class="row">
+              <div class="col-xs-12 col-sm-12">
+                <div class="copyright-info"></div>
+              </div>
+            </div>
+            <div class="back-to-top affix" data-offset-top="10" data-spy="affix" id="back-to-top" style="display: block">
+              <button class="btn btn-primary" title="Back to Top">
+                <i class="fa fa-angle-double-up"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  
+    
+<link rel="stylesheet" href="/etc.clientlibs/dishtv-aem-web-platform/components/d2h/footer/clientlib.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.css" type="text/css">
+<script src="/etc.clientlibs/dishtv-aem-web-platform/components/d2h/footer/clientlib.lc-c13ba24865d3d7086100f946c319b6d4-lc.min.js"></script>
+
+
+
+</div>
+
+    
+</div>
+
+  </div>
+
+    
+</div>
+
+    
+</div>
+
+    
+</div>
+
+  </div>
+
+    
+</div>
+
+
+            
+    
+    <script src="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-d2h-global.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.js"></script>
+<script src="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.js"></script>
+<script src="/etc.clientlibs/dishtv-aem-web-platform/clientlibs/clientlib-site.lc-12dd166752b0ba39bb7edc9050d694c5-lc.min.js"></script>
+
+
+    
+<script type="text/javascript">window.ymConfig = {
+    bot: 'x1582615026470'
+};
+(function() {
+    var w = window,
+        ic = w.YellowMessenger;
+    if ("function" === typeof ic) ic("reattach_activator"), ic("update", ymConfig);
+    else {
+        var d = document,
+            i = function() {
+                i.c(arguments)
+            };
+
+        function l() {
+            var e = d.createElement("script");
+            e.type = "text/javascript", e.async = !0, e.src = "https://app.yellowmessenger.com/widget/main.js";
+            var t = d.getElementsByTagName("script")[0];
+            t.parentNode.insertBefore(e, t)
+        }
+        i.q = [], i.c = function(e) {
+            i.q.push(e)
+        }, w.YellowMessenger = i, w.attachEvent ? w.attachEvent("onload", l) : w.addEventListener("load", l, !1)
+    }
+})();</script>
+
+
+
+
+
+
+<!--D2h ipl-->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jQuery-slimScroll/1.3.8/jquery.slimscroll.min.js"></script>
+<!-- Datepicker JS 20 - 03 - 2025  -->
+<script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js" integrity="sha256-9zljDKpE/mQxmaR4V2cGVaQ7arF3CcXxarvgr7Sj8Uc=" crossorigin="anonymous"></script>
+
+<!--D2h ipl end-->
+    
+
+    
+
+    
+    
+
+        
+        <div class="whatsapp-bot-logo" id="whatsAppLogo" style="display: none;">
+          <img src="/content/dam/dishtv-aem-web-platform/header/whatsapp-bot.png" alt=""/>
+        </div>
+    </body>
+</html>
