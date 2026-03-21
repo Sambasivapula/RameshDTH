@@ -1,24 +1,64 @@
 'use client';
-import { motion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Phone } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import Image from 'next/image';
+import { useState, useEffect } from 'react';
+
+const sliderImages = [
+    '/hero/slide1.png',
+    '/hero/slide2.png',
+    '/hero/slide3.png',
+];
 
 export default function Hero() {
     const wa = encodeURIComponent("Hi, I need DTH service");
+    const [currentImage, setCurrentImage] = useState(0);
+
+    useEffect(() => {
+        const timer = setInterval(() => {
+            setCurrentImage((prev) => (prev + 1) % sliderImages.length);
+        }, 5000);
+        return () => clearInterval(timer);
+    }, []);
 
     return (
-        <section className="relative w-full h-screen flex items-end md:items-center overflow-hidden">
-            {/* Full-screen background image */}
-            <Image
-                src="/hero-bg.png"
-                alt="Family watching TV"
-                fill
-                className="object-cover w-full h-full"
-                priority
-                quality={85}
-                sizes="100vw"
-            />
+        <section className="relative w-full min-h-[100svh] md:h-screen flex items-end md:items-center overflow-hidden bg-[#0A0A0A]">
+            {/* Full-screen background image slider */}
+            <AnimatePresence>
+                <motion.div
+                    key={currentImage}
+                    initial={{ opacity: 0, scale: 1.05 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: 1.2, ease: "easeInOut" }}
+                    className="absolute inset-0 w-full h-full"
+                >
+                    <Image
+                        src={sliderImages[currentImage]}
+                        alt="Family watching TV"
+                        fill
+                        className="object-cover max-md:object-[center_35%] md:object-center w-full h-full"
+                        priority={currentImage === 0}
+                        quality={85}
+                        sizes="100vw"
+                    />
+                </motion.div>
+            </AnimatePresence>
+
+            {/* Pagination Dots */}
+            <div className="absolute bottom-6 left-0 right-0 z-20 flex justify-center gap-2">
+                {sliderImages.map((_, idx) => (
+                    <button
+                        key={idx}
+                        onClick={() => setCurrentImage(idx)}
+                        className={`w-2 h-2 rounded-full transition-all duration-300 ${
+                            idx === currentImage ? 'bg-accent w-6' : 'bg-white/50 hover:bg-white/80'
+                        }`}
+                        aria-label={`Go to slide ${idx + 1}`}
+                    />
+                ))}
+            </div>
             {/* Gradient overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/5 md:bg-gradient-to-r md:from-black/85 md:via-black/40 md:to-transparent" />
 

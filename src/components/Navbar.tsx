@@ -25,9 +25,7 @@ export default function Navbar() {
         <header className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${scrolled ? 'bg-white/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.06)]' : 'bg-transparent'}`}>
             <div className="ctr flex items-center justify-between h-14 md:h-16">
                 <Link href="/" className="flex items-center gap-2">
-                    <div className="w-8 h-8 bg-gradient-to-br from-primary to-primary-light rounded-lg flex items-center justify-center">
-                        <Tv size={16} className="text-white" />
-                    </div>
+                    <img src="/ramesh-logo.jpg" alt="Ramesh DTH Logo" className="h-8 md:h-9 w-auto rounded-md object-contain bg-white/5" />
                     <span className={`text-lg font-extrabold tracking-tight transition-colors duration-300 flex items-center gap-1.5 ${scrolled ? 'text-heading' : 'text-white'}`}>
                         Ramesh <span className="text-accent">DTH</span>
                     </span>
